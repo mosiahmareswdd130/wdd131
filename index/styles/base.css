@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+
+header {
+    background: #1b4965;
+    color: white;
+    padding: 15px 0 0 0; 
+}
+
+#wdd131 {
+    display: block;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #333333; 
+    padding: 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    color: #ffeb3b;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+main h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 2.2rem;
+    margin: 10px 0;
+    font-weight: normal;
+}
+
+/* Country Spotlight Section Styles */
+.section-divider {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 0 auto;
+    width: 90%; /* Leaves a nice gap on the edges just like the example */
+}
+
+.country-section {
+    padding: 20px;
+}
+
+.country-section h3 {
+    text-align: center;
+    font-size: 1.3rem;
+    color: #1d4f73;
+    margin-bottom: 15px;
+}
+
+.country-spotlight {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+
+.flag-container {
+    flex: 0 0 150px; 
+    text-align: center;
+}
+
+.flag-image {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.flag-container figcaption {
+    font-size: 0.75rem;
+    font-style: italic;
+    color: #666;
+    margin-top: 5px;
+}
+
+
+.country-text {
+    flex: 1; 
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+    background: #1d4f73;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 1.2rem;
+}
+
+
+.card-content-flex {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.card-content-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+
+.card p {
+    line-height: 1.5;
+}
+
+.card ul {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+
+.profile-image {
+    width: 150px;
+    height: auto;
+    border: 1px solid #ccc;
+    object-fit: cover;
+}
+
+.hobbies-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover; 
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    background: #1b4965;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+#lastModified {
+    color: #ffeb3b; 
+}
