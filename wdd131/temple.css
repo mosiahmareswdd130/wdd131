@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Sansita", sans-serif;
+}
+
+/* mobile **************************/
+header {
+	background-color: #8d97dc;
+	display: grid;
+	grid-gap: 1rem;
+	padding: 20px;
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	box-shadow: 0 0 30px #333;
+}
+
+header,
+main {
+	margin: 0 auto;
+}
+
+#menu {
+    display: none;
+}
+
+h1 {
+	font-size: 2.5rem;
+	padding: 1rem;
+	background-color: #333;
+	text-align: center;
+	font-family: "Acme", Arial, sans-serif;
+	color: #fff;
+}
+
+
+nav {
+    background-color: #106096;
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+nav ul{
+    list-style: none;
+	display: flex;
+	flex-direction: column;
+}
+
+nav a {
+    display: block;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    text-decoration: none;
+    font-size: larger;
+}
+
+nav a:hover{
+    text-decoration: underline double;
+	background-color: #eee;
+	color: #000;
+}
+.active{
+    color: yellow;
+}
+
+section {
+	margin: 1rem auto;
+	max-width: 1250px;
+	padding: 0.5rem;
+}
+
+img {
+	width: 100%;
+	height: auto;
+	margin: 0.5rem;
+}
+
+.temple {
+	filter: contrast(50%);
+}
+
+.container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	grid-gap: 25px;
+	place-items: center;
+}
+
+
+footer {
+    text-align: center;
+    background: #1b4965;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+#lastModified {
+    color: #ffeb3b; 
+}
+
+/* Larger Views ******************************/
+@media (min-width: 740px) {
+	header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+	nav ul {
+		justify-content: flex-end;
+		flex-direction: row;
+	}
+	nav a {
+		flex: 1 1 100%;
+	}
+/*Mobile*/
+       #menu {
+        display: block;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 2rem;
+        cursor: pointer;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #4B0082;
+    }
+
+    .navigation.open {
+        display: flex;
+    }
+
+    .navigation a {
+        padding: 1rem;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+    }
+/* Deskstop styles*/
+    .navigation {
+        display: flex;
+        justify-content: space-evenly;
+    }
+}
